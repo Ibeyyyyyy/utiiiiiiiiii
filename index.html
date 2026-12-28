@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Untuk Fajar Putri Utami</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <audio id="musik" loop>
+    <source src="lagu-ulang-tahun.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- 1. Layar loading (hitam) -->
+  <section class="layar aktif" id="loading">
+    <canvas id="mandala" aria-label="Bunga mandala"></canvas>
+  </section>
+
+  <!-- 2. Login -->
+  <section class="layar" id="login">
+    <form id="formLogin">
+      <h1>Fajar Putri Utami</h1>
+      <input id="user" placeholder="Username" autocomplete="off" autocapitalize="none" required>
+      <input id="pass" type="password" placeholder="Password" required>
+      <button>Buka Kejutan</button>
+      <p id="salah"></p>
+    </form>
+  </section>
+
+  <!-- 4. Halaman utama -->
+  <section class="layar" id="utama">
+    <h1>Selamat Ulang Tahun</h1>
+    <h2 id="nama"></h2>
+
+    <div class="kartu">
+      <h2>Surat Untukmu</h2>
+      <p id="surat"></p>
+    </div>
+
+    <div class="kartu">
+      <h2>Kenangan Kita</h2>
+      <div class="galeri" id="galeri"></div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
