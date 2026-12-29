@@ -5,7 +5,7 @@ const DATA = {
   password: "iibeeyy",
   surat: `selamat ulang tahun uti,
 
-Selamat ulang tahun. Hari ini dunia merayakan hadirnya kamu, dan aku jadi orang yang paling bersyukur.
+Hari ini aku merayakan hadirmu di saat semua orang tertidur, dan aku jadi orang yang paling bersyukur.
 
 Semoga kamu selalu sehat, bahagia, dan semua impianmu satu per satu jadi nyata.
 
@@ -66,7 +66,7 @@ $('formLogin').addEventListener('submit', e => {
     ketik();         // mengetik surat
     return;
   }
-  $('salah').textContent = "Hmm, belum tepat. Coba lagi ya ♥";
+  $('salah').textContent = "Yahhhh, nanti dibukanya bandel banget ciii😝 ♥";
   const f = $('formLogin');
   f.classList.remove('goyang');
   void f.offsetWidth;          // ulangi animasi goyang
